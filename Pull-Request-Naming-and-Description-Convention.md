@@ -1,8 +1,8 @@
-##PR Naming
+#PR Naming
 
 #<story-id> story description
 
-##Example
+#Example
 
 #869522144 Build HQ for meetings
 
