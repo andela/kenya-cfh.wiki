@@ -7,7 +7,7 @@
 
 Any line cannot be longer than a 100 characters, meaning be concise.
 
-**Subject line** <type> should be:
+**Subject line** ```<type>``` should be:
 
  * feature
  * bug
@@ -17,7 +17,8 @@ Any line cannot be longer than a 100 characters, meaning be concise.
  * documentation
  * style
  * test
-<scope> should be something specific to the commit change. For example:
+
+```<scope>``` should be something specific to the commit change. For example:
 
 costume
  * flight
@@ -25,7 +26,7 @@ costume
  * fan-base
  * logo and so on.
 
-<subject> text should:
+```<subject>``` text should:
 
  * use present tense: "save" not "saved" or "saving"
  * not capitalize first letter i.e no "Carry to safety"
@@ -35,6 +36,7 @@ costume
 
  * written in present tense.
  * include reason for change and difference in the previous behaviour
+
 **Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. It should be written as:
 
 ```
