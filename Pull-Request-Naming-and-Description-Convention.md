@@ -2,7 +2,7 @@
 
 #<story-id> story description
 
-#Example
+Example
 
 #869522144 Build HQ for meetings
 
@@ -10,7 +10,6 @@
 
 The description should contain the following headings and the related content:
 
-```
 #### What does this PR do?
 #### Description of Task to be completed?
 #### How should this be manually tested?
@@ -18,4 +17,3 @@ The description should contain the following headings and the related content:
 #### What are the relevant pivotal tracker stories?
 #### Screenshots (if appropriate)
 #### Questions:
-```
